@@ -1,0 +1,56 @@
+.about-container {
+  padding-top: 6rem;
+  padding: 2rem;
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+  color: var(--text);
+}
+
+.about-container h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: var(--primary);
+}
+
+.about-container p {
+  margin-top: 1rem;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+/* Botões de navegação */
+.btn {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 2rem;
+}
+
+.dashboard {
+  background: var(--primary);
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.dashboard:hover {
+  background: var(--primary-hover);
+}
+
+.singOut {
+  background: #ef4444;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.singOut:hover {
+  background: #dc2626;
+}
